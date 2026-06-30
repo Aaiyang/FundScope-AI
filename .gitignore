@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+data/*.db
+front_web/node_modules/
+front_web/dist/

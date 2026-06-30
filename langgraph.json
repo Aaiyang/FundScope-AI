@@ -1,0 +1,7 @@
+{
+  "dependencies": ["./background"],
+  "graphs": {
+    "fund_agent": "./background/app/agents/studio_graph.py:studio_agent_graph"
+  },
+  "env": "./background/.env"
+}
